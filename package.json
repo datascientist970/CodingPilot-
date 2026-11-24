@@ -609,10 +609,10 @@
     "vscode:prepublish": "node esbuild.js --production",
     "watch": "node esbuild.js --watch"
   },
-  "version": "1.4.1",
+  "version": "1.4.2",
   "repository": {
     "type": "git",
-    "url": "https://github.com/datascientist970/devpilot"
+    "url": "https://github.com/datascientist970/CodingPilot-"
   },
   "license": "MIT",
   "keywords": [
@@ -631,5 +631,8 @@
     "color": "#0F172A",
     "theme": "dark"
   },
-  "homepage": "https://github.com/datascientist970/devpilot"
+  "homepage": "https://github.com/datascientist970/CodingPilot-",
+  "bugs": {
+    "url": "https://github.com/datascientist970/CodingPilot-/issues"
+  }
 }

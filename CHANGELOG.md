@@ -1,5 +1,10 @@
 # Change Log
 
+## [1.4.2] — GitHub link aur listing README theek
+
+- **Wajah:** `package.json` mein repository aur homepage abhi bhi `github.com/datascientist970/devpilot` ki taraf thay — wo repo maujood hi nahi hai, is liye Marketplace listing ka logo aur GitHub link toote huay thay. Listing mein dikhne wala README bhi purana tha (jo "DevPilot" se shuru hota tha), is liye Google search mein "Coding Pilot" likhne par listing upar nahi aati thi.
+- **Fix:** repository, homepage aur Issues ka link ab asli repo `github.com/datascientist970/CodingPilot-` ki taraf hai. Listing ka README ab naya wala hai jo "Coding Pilot" se shuru hota hai. Code mein koi tabdeeli nahi — sirf links aur README.
+
 ## [1.4.1] — Empty "Code Quality" click showed nothing (fixed)
 
 - **Wajah:** aapki file mein Code Quality ke **0 issues** thay —

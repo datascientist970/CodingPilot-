@@ -9,7 +9,7 @@
 *Scan. Fix. Test. Document. — in 24 languages, in your original file, with your confirmation.*
 
 [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/dawood406.devpilot-ai?label=VS%20Code%20Marketplace&logo=visual-studio-code)](https://marketplace.visualstudio.com/items?itemName=dawood406.devpilot-ai)
-[![Version](https://img.shields.io/badge/version-1.4.1-teal)](https://marketplace.visualstudio.com/items?itemName=dawood406.devpilot-ai)
+[![Version](https://img.shields.io/badge/version-1.4.2-teal)](https://marketplace.visualstudio.com/items?itemName=dawood406.devpilot-ai)
 [![Languages](https://img.shields.io/badge/languages-24-blue)](#-supported-languages)
 [![Commands](https://img.shields.io/badge/commands-38-blueviolet)](#-commands)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -195,7 +195,7 @@ A: No. Fixes ask for confirmation by default, are syntax-checked before applying
 A: 24 — Python, C, C++, JavaScript, TypeScript, JSX, TSX, Java, C#, Go, Rust, PHP, Ruby, Swift, Kotlin, Dart, Lua, SQL, HTML, CSS, R, Scala, Perl and Jupyter Notebook (`.ipynb`).
 
 **Q: Why is it called Coding Pilot on the Marketplace but DevPilot inside VS Code?**
-A: The Marketplace display name is **Coding Pilot** (`dawood406.devpilot-ai`); the sidebar and commands still say **DevPilot**. Same extension, same version (1.4.1).
+A: The Marketplace display name is **Coding Pilot** (`dawood406.devpilot-ai`); the sidebar and commands still say **DevPilot**. Same extension, same version (1.4.2).
 
 **Q: How is this different from a linter?**
 A: A linter lists problems. Coding Pilot lists them, explains them, fixes them in place with your confirmation, generates tests to prove the fix, and documents the result.
@@ -216,6 +216,7 @@ Press `F5` in VS Code to launch the Extension Development Host.
 
 ## 🗺️ Roadmap
 
+- ✅ **v1.4.2** — GitHub link theek: repository, homepage aur saare links ab asli repo `datascientist970/CodingPilot-` ki taraf jaate hain (pehle `devpilot` repo ki taraf thay jo maujood hi nahi tha, is liye listing ka logo aur GitHub link toote huay thay). Listing ka README ab "Coding Pilot" naam se shuru hota hai.
 - ✅ **v1.4.1** — Empty issue categories expand with a "No … issues" note; AI Code Quality Review warns instead of silently doing nothing with no provider.
 - ✅ **v1.4.0** — Dependency checks & install, test pre-flight, progress bars with % and elapsed time.
 - ⚪ **Planned** — A real screen recording of the extension (replacing the AI-generated tour video above).
