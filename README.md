@@ -8,6 +8,7 @@
 
 *Scan. Fix. Test. Document. — in 24 languages, in your original file, with your confirmation.*
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18056/badge)](https://www.bestpractices.dev/projects/18056)
 [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/dawood406.devpilot-ai?label=VS%20Code%20Marketplace&logo=visual-studio-code)](https://marketplace.visualstudio.com/items?itemName=dawood406.devpilot-ai)
 [![Version](https://img.shields.io/badge/version-1.4.2-teal)](https://marketplace.visualstudio.com/items?itemName=dawood406.devpilot-ai)
 [![Languages](https://img.shields.io/badge/languages-24-blue)](#-supported-languages)
