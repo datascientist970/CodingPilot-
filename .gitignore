@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+# Note: dist/extension.js is currently committed and is the extension entry
+# point (package.json "main"). Ignoring dist/ here does not untrack it and
+# does not affect the VSIX, whose contents are controlled by .vscodeignore
+# (dist/ must stay in the VSIX). Do not untrack or delete the committed
+# dist/extension.js until the release process is confirmed to always run
+# the build (vscode:prepublish) before packaging.
+out/
+dist/
+
+# Packaged extension
+*.vsix
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Test and coverage output
+coverage/
+.nyc_output/
+.vscode-test/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
